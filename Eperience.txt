@@ -1,0 +1,16 @@
+Total experience 	14 years
+Experience in c# (Are you currently using c#)	 Yes
+Are you currently using .net framework 		YES
+Experience in .net core			5 Years
+Experience in .net 5/6/7		Yes
+Experience in MVC/WEB API		Yes
+Experience in database sql server/ Entity framework 	Yes
+Experience in end to end deployment 		Yes
+Experience in banking			yes
+
+Current salary 			15500
+Expected salary 		16000
+Notice period 			30 days
+Nationality 			Indian
+Current visa status		EP
+Reason for change		No Project
